@@ -1,0 +1,28 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# Image processing
+opencv-python-headless==4.8.1.78
+Pillow==10.1.0
+numpy==1.24.3
+scikit-image==0.22.0
+scipy==1.11.4
+
+# Deep Learning and YOLO
+torch==2.1.0
+torchvision==0.16.0
+ultralytics==8.0.200
+
+# OCR for license plate reading
+easyocr==1.7.0
+
+# Database (SQLite is built-in, but we need SQLAlchemy for advanced features)
+sqlalchemy==2.0.23
+
+# Additional utilities
+python-jose[cryptography]==3.3.0  # For JWT tokens if needed
+python-dotenv==1.0.0  # For environment variables
+httpx==0.25.1  # For async HTTP requests
+aiofiles==23.2.1  # For async file operations
